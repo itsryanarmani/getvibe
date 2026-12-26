@@ -27,15 +27,14 @@ Open `http://localhost:8080` in your browser. No build step or external dependen
 
 ## Why
 
-Developers using agentic coding CLIs (Claude Code, Codex, Gemini) want small, local-first companion tools without dashboards or cloud accounts. getvibe.dev is the static hub for The Vibe Suite—nine single-command companions (`viberadio`, `vibemovie`, `vibelive`, `vibeshare`, `vibedonate`, `vibedate`, `vibeads`, `vibenotifications`, `vibecodereview`) so visitors can pick a tool and copy its install command in seconds.
+Developers using agentic coding CLIs (Claude Code, Codex, Gemini) want small, local-first companion tools without dashboards or cloud accounts. getvibe.dev is the static hub for The Vibe Suite (`viberadio`, `vibemovie`, `vibelive`, `vibeshare`, `vibedonate`, `vibedate`, `vibeads`, `vibenotifications`, `vibecodereview`, plus `vibebrand`) so visitors can pick a tool and copy its install command in seconds.
 
 ## Usage
 
-- Browse the landing page at `index.html` or any tool subpage under `/<slug>/` (for example `/viberadio/`, `/vibecodereview/`, `/vibenotifications/`).
-- Run the repository's test suite:
+Browse the landing page at `index.html` or any tool subpage under `/<slug>/` (for example `/viberadio/`, `/vibecodereview/`, `/vibenotifications/`). Verify the live site responds over HTTP:
 
 ```bash
-ls tests
+curl -sI https://getvibe.dev | head -n 1
 ```
 
 ## How it works
